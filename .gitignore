@@ -1,0 +1,21 @@
+# Build output
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.obj
+*.pdb
+*.idb
+*.log
+*.tlog/
+*.exe
+*.ilk
+
+# Qt generated
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
